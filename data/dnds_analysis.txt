@@ -1,0 +1,13 @@
+dN/dS Analysis — L4.15 Core-Exclusive Variants
+==================================================
+
+Total: 39, dN: 37, dS: 0, Intergenic: 2
+By category:
+  Conserved hypotheticals: total=15, dN=15, dS=0, dN/dS=∞
+  Intermediary metabolism & respiration: total=7, dN=7, dS=0, dN/dS=∞
+  Cell wall & cell processes: total=5, dN=5, dS=0, dN/dS=∞
+  Regulatory proteins: total=4, dN=4, dS=0, dN/dS=∞
+  PE/PPE: total=3, dN=3, dS=0, dN/dS=∞
+  Lipid metabolism: total=2, dN=2, dS=0, dN/dS=∞
+  Regulatory: total=2, dN=0, dS=0, dN/dS=-
+  Information pathways: total=1, dN=1, dS=0, dN/dS=∞

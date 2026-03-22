@@ -1,0 +1,40 @@
+SPDI,Gene,Effect,Impact,Description,Functional_Category,Exclusivity
+NC_000962.3:42432:C:T,Rv0040c,splice_region & stop_retained,LOW,Possible integral membrane protein,Cell wall & cell processes,1.0
+NC_000962.3:589691:G:A,Rv0499,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,1.0
+NC_000962.3:1004800:G:A,prrB,missense_variant,MODERATE,Two-component sensor histidine kinase PrrB,Regulatory proteins,1.0
+NC_000962.3:2269880:A:C,Rv2024c,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,1.0
+NC_000962.3:2443927:C:T,Rv2181,missense_variant,MODERATE,Glycosyltransferase,Cell wall & cell processes,1.0
+NC_000962.3:2492661:C:T,glnA2,missense_variant,MODERATE,Glutamine synthetase GlnA2,Intermediary metabolism & respiration,1.0
+NC_000962.3:2821032:A:G,fadD35,missense_variant,MODERATE,Fatty-acid-CoA synthase FadD35,Lipid metabolism,1.0
+NC_000962.3:3199889:G:A,rpsB,missense_variant,MODERATE,30S ribosomal protein S2,Information pathways,1.0
+NC_000962.3:3606830:G:A,desA3,missense_variant,MODERATE,Acyl-ACP desaturase DesA3,Lipid metabolism,1.0
+NC_000962.3:3675494:GA:G,Rv3294c,frameshift_variant,HIGH,Conserved hypothetical protein,Conserved hypotheticals,1.0
+NC_000962.3:550849:C:T,Rv0458,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:588097:T:C,Rv0497,missense_variant,MODERATE,Hypothetical protein,Conserved hypotheticals,0.957
+NC_000962.3:589638:G:A,Rv0499,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.957
+NC_000962.3:855394:G:A,adhB,missense_variant,MODERATE,Alcohol dehydrogenase,Intermediary metabolism & respiration,0.971
+NC_000962.3:1380383:A:G,sugB,missense_variant,MODERATE,ABC transporter permease SugB,Cell wall & cell processes,0.971
+NC_000962.3:1489877:C:T,PE_PGRS24,missense_variant,MODERATE,PE-PGRS family protein,PE/PPE,0.985
+NC_000962.3:1536523:T:G,Rv1364c,missense_variant,MODERATE,Probable serine/threonine-protein kinase,Regulatory proteins,0.957
+NC_000962.3:1701673:G:A,Rv1510,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:2170810:G:A,intergenic,intergenic_region,MODIFIER,Intergenic region,Regulatory,0.957
+NC_000962.3:2181923:G:T,Rv1930c,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.957
+NC_000962.3:2189058:C:A,Rv1937,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:2244294:C:CG,Rv1999c,frameshift_variant,HIGH,Probable transcriptional regulator,Regulatory proteins,0.957
+NC_000962.3:2404176:G:A,Rv2144c,missense_variant,MODERATE,Transport protein,Cell wall & cell processes,0.971
+NC_000962.3:2752430:C:CAA,Rv2451,frameshift_variant,HIGH,Hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:2871527:C:T,aroE,missense_variant,MODERATE,Shikimate 5-dehydrogenase,Intermediary metabolism & respiration,0.956
+NC_000962.3:3026792:C:T,sthA,missense_variant,MODERATE,Soluble pyridine nucleotide transhydrogenase,Intermediary metabolism & respiration,0.956
+NC_000962.3:3040975:G:C,Rv2728c,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:3097638:G:A,sirR,missense_variant,MODERATE,Transcriptional regulator SirR,Regulatory proteins,0.971
+NC_000962.3:3111876:C:T,Rv2803,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.985
+NC_000962.3:3303257:G:A,Rv2951c,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.956
+NC_000962.3:3503532:C:T,Rv3137,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.957
+NC_000962.3:3685011:G:C,atsB,missense_variant,MODERATE,Arylsulfatase,Intermediary metabolism & respiration,0.985
+NC_000962.3:3747811:G:A,PPE55,missense_variant,MODERATE,PPE family protein,PE/PPE,0.985
+NC_000962.3:3750663:C:T,PPE55,missense_variant,MODERATE,PPE family protein,PE/PPE,0.957
+NC_000962.3:3887437:A:C,ilvB2,missense_variant,MODERATE,Acetolactate synthase,Intermediary metabolism & respiration,0.970
+NC_000962.3:4172846:G:C,intergenic,intergenic_region,MODIFIER,Intergenic region,Regulatory,0.957
+NC_000962.3:4178363:A:G,Rv3729,missense_variant,MODERATE,Conserved hypothetical protein,Conserved hypotheticals,0.957
+NC_000962.3:4221501:C:T,Rv3776,missense_variant,MODERATE,Probable short-chain dehydrogenase,Intermediary metabolism & respiration,0.970
+NC_000962.3:4378473:C:T,eccC2,missense_variant,MODERATE,ESX-1 secretion ATPase EccC2,Cell wall & cell processes,0.956

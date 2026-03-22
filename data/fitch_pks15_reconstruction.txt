@@ -1,0 +1,15 @@
+=== Fitch Parsimony Reconstruction: pks15/1 7-bp deletion ===
+
+Tips: 68 (deleted=30, intact=38)
+Root state: I (intact/PGL+)
+Parsimony score (transitions): 23
+  Losses (I→D): 17
+  Gains (D→I): 6
+Consistency Index (CI): 0.0435
+Retention Index (RI): 0.2414
+Homoplasy Index (HI): 0.9565
+
+Interpretation:
+  CI=0.0435 indicates extreme homoplasy.
+  A CI of 1.0 would indicate a single origin; CI=0.0435 indicates
+  23 independent events required to explain the distribution.
